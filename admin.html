@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Admin Antrian</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="header">
+
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/68/Logo_Imigrasi_Indonesia.png"
+      class="logo">
+
+      <h1>Admin Sistem Antrian</h1>
+
+      <p>Kantor Imigrasi Lubuklinggau</p>
+
+    </div>
+
+    <div class="card">
+
+      <h2>NOMOR SAAT INI</h2>
+
+      <div class="nomor" id="adminNomor">
+        A-000
+      </div>
+
+      <button onclick="panggilBerikutnya()">
+        Panggil Berikutnya
+      </button>
+
+      <br><br>
+
+      <button onclick="lewatiAntrian()" class="resetBtn">
+        Lewati Antrian
+      </button>
+
+      <br><br>
+
+      <button onclick="resetAntrian()" class="resetBtn">
+        Reset Antrian
+      </button>
+
+    </div>
+
+  </div>
+
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="admin.js"></script>
+
+</body>
+</html>

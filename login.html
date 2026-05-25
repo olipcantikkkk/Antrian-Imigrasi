@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Admin Login</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+
+    <div class="logo-nav">
+      <i class="fa-solid fa-layer-group"></i>
+      <span>AntrianPro</span>
+    </div>
+
+    <div class="menu">
+      <a href="index.html">
+        Display
+      </a>
+
+      <a href="#" class="active">
+        Admin Login
+      </a>
+    </div>
+
+  </div>
+
+  <div class="container">
+
+    <div class="card">
+
+      <h2>LOGIN ADMIN</h2>
+
+      <input type="text"
+      id="username"
+      placeholder="Username"
+      class="input">
+
+      <br><br>
+
+      <input type="password"
+      id="password"
+      placeholder="Password"
+      class="input">
+
+      <br><br>
+
+      <button onclick="loginAdmin()">
+        Login
+      </button>
+
+    </div>
+
+  </div>
+
+  <script>
+
+    function loginAdmin(){
+      const username = document.getElementById('username').value.trim();
+      const password = document.getElementById('password').value;
+
+      if (username === 'admin' && password === 'admin123') {
+        window.location.href = 'admin.html';
+      } else {
+        alert('Username atau password salah');
+      }
+    }
+
+  </script>
+
+</body>
+</html>

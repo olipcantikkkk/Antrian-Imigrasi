@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Sistem Antrian Imigrasi</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- ICON -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+
+    <div class="logo-nav">
+      <i class="fa-solid fa-layer-group"></i>
+      <span>AntrianPro</span>
+    </div>
+
+    <div class="menu">
+      <a href="index.html" class="active">
+        Display
+      </a>
+
+      <a href="login.html">
+        Admin Login
+      </a>
+    </div>
+
+  </div>
+
+  <!-- CONTENT -->
+  <div class="container">
+
+    <div class="header">
+
+      <img src="#" class="logo" alt="Logo Antrian Imigrasi" loading="lazy">
+
+      <h1>Sistem Antrian Imigrasi</h1>
+
+      <p>
+        Kantor Imigrasi Kelas III Non TPI Lubuklinggau
+      </p>
+
+    </div>
+
+    <div class="card">
+
+      <h2>NOMOR ANTRIAN DIPANGGIL</h2>
+
+      <div class="nomor" id="nomorDisplay">
+        A-000
+      </div>
+
+      <div class="layanan">
+        Pelayanan Paspor
+      </div>
+
+      <button onclick="ambilAntrian()">
+        Ambil Nomor
+      </button>
+
+      <p class="info">
+        Silakan menunggu nomor antrian Anda dipanggil.
+      </p>
+
+    </div>
+
+  </div>
+
+  <div class="popup" id="popup" style="display:none;">
+    <div class="popup-card">
+      <h2>Nomor Antrian Anda</h2>
+      <div class="nomor" id="popupNomor">A-000</div>
+      <p id="tanggal"></p>
+      <button onclick="tutupPopup()">Tutup</button>
+    </div>
+  </div>
+
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="display.js"></script>
+
+</body>
+</html>
